@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 class LiveMEA:
-    SERVER_URL = "https://livemeaservice2.alpvision.com"
+    SERVER_URL = "https://livemeaservice.finalspark.com"
     MAX_QUEUE_SIZE = 100
     DEFAULT_DURATION = 5
 
